@@ -14,7 +14,7 @@ author_profile: true
 Conferences & Journals
 ======
 
-* **Markovian Experimental Design under Concept Drift** [[Paper]](/files/C_MarkovianExperimental_NeurIPS_2026.pdf) [[Code]](https://github.com/neu-spiral/MarkovExp)
+* **Markovian Experimental Design under Concept Drift** [[Paper]](/files/C_MarkovianExperimental_NeurIPS_2026.pdf) [[Poster]](/files/P_MarkovianExperimental_NeurIPS_2026.pdf) [[Code]](https://github.com/neu-spiral/MarkovExp)
   * Published in **NeurIPS, 2026**
   * Recommended citation: **A. Y. Yıldız**, L. Su, C. Joe-Wong, E. Yeh, and S. Ioannidis, "Markovian Experimental Design under Concept Drift." Advances in Neural Information Processing Systems 39 (2026).
 
