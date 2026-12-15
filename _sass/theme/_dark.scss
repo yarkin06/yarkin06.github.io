@@ -51,4 +51,11 @@ html[data-theme="dark"] {
     --global-text-color                 : #{$text};
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$background-lighter};
+
+    /* GitHub's brand color is near-black, so it disappears on the dark background */
+    .social-icons .fa-github,
+    .social-icons .fa-github-alt,
+    .social-icons .fa-github-square {
+        color: #{$text};
+    }
 }
