@@ -10,7 +10,7 @@ Research Projects
 ------
 * **Per-PRB Radar Detection and Localization in 5G NR Spectrograms**, *Present*
     * Developed deep-learning-based spectrum-sensing models to localize radar emissions at per-resource-block resolution in 5G NR recordings, demonstrating reliable fine-grained detection under severe class imbalance and low-SNR conditions.
-* **Markovian Experimental Design under Concept Drift**, *Present*, [View Publication](/files/C_MarkovianExperimental_NeurIPS_2026.pdf)
+* **Markovian Experimental Design under Concept Drift**, *Present*, [View Publication](https://openreview.net/forum?id=4acu0z3RVl#discussion)
     * Implemented Kalman-filter-based data selection strategies to combat concept drift in sequential learning settings, demonstrating sustained predictive performance under non-stationary data distributions with provable optimality guarantees.
 * **Communication-Aware Distributed Inference with Compression and Pruning**, *Present*, [View Publication](https://arxiv.org/abs/2609.30413)
     * Developed communication-aware pruning, mapping, and latent-representation compression for distributed inference to cut latency and network overhead across heterogeneous edge devices, achieving up to $26\times$ speedup on Colosseum and Raspberry Pi testbeds with Lyapunov-based delay guarantees.

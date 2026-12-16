@@ -15,8 +15,6 @@
   recent: true
   links:
     - label: "Paper"
-      url: "/files/C_MarkovianExperimental_NeurIPS_2026.pdf"
-    - label: "OpenReview"
       url: "https://openreview.net/forum?id=4acu0z3RVl#discussion"
     - label: "Poster"
       url: "/files/P_MarkovianExperimental_NeurIPS_2026.pdf"

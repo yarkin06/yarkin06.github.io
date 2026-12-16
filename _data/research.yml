@@ -15,7 +15,7 @@
   summary: "Kalman-filter-based data selection that keeps models accurate when re-trained on non-stationary data, with provable optimality guarantees."
   links:
     - label: "Paper"
-      url: "/files/C_MarkovianExperimental_NeurIPS_2026.pdf"
+      url: "https://openreview.net/forum?id=4acu0z3RVl#discussion"
     - label: "Code"
       url: "https://github.com/neu-spiral/MarkovExp"
 
