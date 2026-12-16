@@ -2,22 +2,10 @@
 # "tag" (optional) shows as a small label; "links" (optional) become buttons.
 
 - title: "Communication-Aware Distributed Inference"
-  tag: "ACM MobiHoc 2026"
   summary: "Pruning, mapping, and latent-representation compression for distributed inference across heterogeneous edge devices, achieving up to 26× speedup on Colosseum and Raspberry Pi testbeds with Lyapunov-based delay guarantees."
-  links:
-    - label: "Paper"
-      url: "https://arxiv.org/abs/2609.30413"
-    - label: "Code"
-      url: "https://github.com/neu-spiral/communication-aware-inference"
 
 - title: "Markovian Experimental Design under Concept Drift"
-  tag: "NeurIPS 2026"
   summary: "Kalman-filter-based data selection that keeps models accurate when re-trained on non-stationary data, with provable optimality guarantees."
-  links:
-    - label: "Paper"
-      url: "https://openreview.net/forum?id=4acu0z3RVl#discussion"
-    - label: "Code"
-      url: "https://github.com/neu-spiral/MarkovExp"
 
 - title: "Per-PRB Radar Detection in 5G NR"
   summary: "Deep-learning spectrum sensing that localizes radar emissions at per-resource-block resolution in 5G NR recordings, staying reliable under severe class imbalance and low SNR."

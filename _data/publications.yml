@@ -27,6 +27,7 @@
   authors: "P. Gholami, T. T. Davarakis, T. Li, M. Sirera Perelló, S. Reddy, **A. Y. Yıldız**, A. Arora, A. Eryilmaz, S. Ioannidis, C. Li, H. Seferoglu, and N. Shroff"
   venue: "Proceedings of the Twenty-seventh International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (2026)"
   recent: true
+  bib: "compression.bib"
   links:
     - label: "Paper"
       url: "https://arxiv.org/abs/2609.30413"
