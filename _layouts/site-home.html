@@ -10,16 +10,16 @@ layout: site
     <div class="prose">
       {{ content }}
     </div>
-    <ul class="contact">
-      {% if author.email %}<li><a href="mailto:{{ author.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>{{ author.email }}</a></li>{% endif %}
-      {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a></li>{% endif %}
-      {% if author.orcid %}<li><a href="{{ author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>{% endif %}
-      {% if author.github %}<li><a href="https://github.com/{{ author.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></li>{% endif %}
-      {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a></li>{% endif %}
-      {% if page.cv %}<li><a href="{{ page.cv | prepend: base_path }}"><i class="fa-solid fa-file-lines" aria-hidden="true"></i>CV</a></li>{% endif %}
-    </ul>
   </div>
   {% if page.portrait %}<img class="portrait" src="{{ base_path }}/images/{{ page.portrait }}" alt="{{ author.name }}" width="640" height="800">{% endif %}
+  <ul class="contact">
+    {% if author.email %}<li><a href="mailto:{{ author.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>{{ author.email }}</a></li>{% endif %}
+    {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a></li>{% endif %}
+    {% if author.github %}<li><a href="https://github.com/{{ author.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></li>{% endif %}
+    {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a></li>{% endif %}
+    {% if page.cv %}<li><a href="{{ page.cv | prepend: base_path }}"><i class="fa-solid fa-file-lines" aria-hidden="true"></i>CV</a></li>{% endif %}
+    {% if author.orcid %}<li><a href="{{ author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>{% endif %}
+  </ul>
 </section>
 
 {% if site.data.news %}

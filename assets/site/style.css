@@ -134,7 +134,7 @@ h2 { font-size: 1.45rem; margin: 0 0 18px; }
 .hero {
   display: grid;
   grid-template-columns: 1fr 250px;
-  gap: 48px;
+  gap: 8px 48px;
   align-items: start;
 }
 .hero h1 { font-size: 2.4rem; margin: 0; }
@@ -155,7 +155,8 @@ h2 { font-size: 1.45rem; margin: 0 0 18px; }
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 22px 0 0;
+  grid-column: 1 / -1; /* spans under both the text and the photo */
+  margin: 0;
   padding: 0;
 }
 .contact a {
