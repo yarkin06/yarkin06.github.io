@@ -8,6 +8,7 @@
   --line: #e4e6e3;
   --accent: #2b5cc4; /* same blue as the AYY favicon */
   --accent-soft: #e9effb;
+  --title: #0f766e; /* entry and paper titles, kept apart from the blue used for links */
   --serif: "Source Serif 4", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --radius: 10px;
@@ -22,6 +23,7 @@ html[data-theme="dark"] {
   --line: #262a30;
   --accent: #7ea6ff;
   --accent-soft: #141d31;
+  --title: #5fd1c4;
   color-scheme: dark;
 }
 
@@ -199,7 +201,7 @@ h2 { font-size: 1.45rem; margin: 0 0 18px; }
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
-.card h3 { font-size: 1.08rem; margin: 10px 0 8px; }
+.card h3 { font-size: 1.08rem; margin: 10px 0 8px; color: var(--title); }
 .card h3:first-child { margin-top: 0; }
 .card p { flex: 1; margin: 0 0 14px; color: var(--muted); font-size: 0.93rem; }
 
@@ -236,7 +238,7 @@ h2 { font-size: 1.45rem; margin: 0 0 18px; }
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
-.pub-title { font-family: var(--sans); font-size: 1.02rem; letter-spacing: 0; margin: 10px 0 4px; }
+.pub-title { font-family: var(--sans); font-size: 1.02rem; letter-spacing: 0; margin: 10px 0 4px; color: var(--title); }
 .pub-authors { margin: 0; color: var(--muted); font-size: 0.92rem; }
 .pub-authors strong { color: var(--text); font-weight: 600; }
 .pub-venue { margin: 2px 0 12px; color: var(--muted); font-size: 0.92rem; font-style: italic; }
@@ -253,6 +255,10 @@ h2 { font-size: 1.45rem; margin: 0 0 18px; }
 .prose > ul { list-style: none; margin: 0; padding: 0; }
 .prose > ul > li { padding: 16px 0; border-top: 1px solid var(--line); }
 .prose > ul > li:first-child { border-top: 0; padding-top: 0; }
+.prose > ul > li > strong:first-child { color: var(--title); }
+/* Entries without a bold name (Honors, most of Services) color their main line instead */
+.prose > ul > li:not(:has(> strong)) { color: var(--title); }
+.prose > ul > li > ul { color: var(--text); }
 .prose li > em { color: var(--muted); font-style: normal; font-size: 0.92rem; }
 .prose ul ul { list-style: none; margin: 6px 0 0; padding: 0 0 0 14px; border-left: 2px solid var(--line); }
 .prose ul ul > li { margin: 2px 0; }
