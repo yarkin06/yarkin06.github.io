@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: site-page
 title: "Honors & Awards"
 permalink: /honors/
 author_profile: true

@@ -1,0 +1,56 @@
+{% include base_path %}<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" data-theme="{% if site.site_theme == 'dark' %}dark{% else %}light{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <script>
+    // Apply the visitor's saved light/dark choice before the page paints
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="alternate" type="application/atom+xml" href="{{ base_path }}/feed.xml" title="{{ site.title }} Feed">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="{{ base_path }}/assets/site/style.css">
+  {% include head/custom.html %}
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="{{ base_path }}/">{{ site.title }}</a>
+      <nav aria-label="Main">
+        {% for link in site.data.navigation.main %}
+          {% if link.url contains "://" %}{% assign href = link.url %}{% else %}{% assign href = link.url | prepend: base_path %}{% endif %}
+          <a href="{{ href }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode">
+        <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+        <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {{ content }}
+  </main>
+
+  <footer class="bottom">
+    <div class="wrap">
+      <span>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
+      <span>Last updated {{ site.time | date: "%B %-d, %Y" }}</span>
+    </div>
+  </footer>
+
+  <script src="{{ base_path }}/assets/site/site.js"></script>
+</body>
+</html>

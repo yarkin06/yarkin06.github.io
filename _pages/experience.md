@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: site-page
 title: "Experience"
 permalink: /experience/
 author_profile: true

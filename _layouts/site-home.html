@@ -1,0 +1,66 @@
+---
+layout: site
+---
+{% assign author = site.author %}
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>{{ author.name }}</h1>
+    {% if page.role %}<p class="role">{{ page.role }}</p>{% endif %}
+    <div class="prose">
+      {{ content }}
+    </div>
+    <ul class="contact">
+      {% if author.email %}<li><a href="mailto:{{ author.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>{{ author.email }}</a></li>{% endif %}
+      {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a></li>{% endif %}
+      {% if author.orcid %}<li><a href="{{ author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>{% endif %}
+      {% if author.github %}<li><a href="https://github.com/{{ author.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></li>{% endif %}
+      {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a></li>{% endif %}
+      {% if page.cv %}<li><a href="{{ page.cv | prepend: base_path }}"><i class="fa-solid fa-file-lines" aria-hidden="true"></i>CV</a></li>{% endif %}
+    </ul>
+  </div>
+  {% if page.portrait %}<img class="portrait" src="{{ base_path }}/images/{{ page.portrait }}" alt="{{ author.name }}" width="640" height="800">{% endif %}
+</section>
+
+{% if site.data.news %}
+<section class="block">
+  <h2>News</h2>
+  <ul class="news">
+    {% for item in site.data.news %}
+    <li><time>{{ item.date }}</time><span>{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if site.data.research %}
+<section class="block">
+  <h2>Research</h2>
+  <div class="cards">
+    {% for item in site.data.research %}
+    <article class="card">
+      {% if item.tag %}<span class="pill">{{ item.tag }}</span>{% endif %}
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.summary }}</p>
+      {% if item.links %}
+      <div class="buttons">
+        {% for link in item.links %}<a class="btn" href="{{ link.url | relative_url }}">{{ link.label }}</a>{% endfor %}
+      </div>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="block">
+  <div class="block-head">
+    <h2>Recent papers</h2>
+    <a class="more" href="{{ base_path }}/publications/">All publications &rarr;</a>
+  </div>
+  <div class="pubs">
+    {% for pub in site.data.publications %}
+      {% if pub.recent %}{% include site/publication.html pub=pub %}{% endif %}
+    {% endfor %}
+  </div>
+</section>

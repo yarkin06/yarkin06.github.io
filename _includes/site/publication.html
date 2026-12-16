@@ -1,0 +1,13 @@
+{% assign pub = include.pub %}
+<article class="pub">
+  <span class="pill">{{ pub.badge }}</span>
+  <h3 class="pub-title">{{ pub.title }}</h3>
+  <p class="pub-authors">{{ pub.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+  <p class="pub-venue">{{ pub.venue }}</p>
+  {% if pub.links or pub.bib %}
+  <div class="buttons">
+    {% for link in pub.links %}<a class="btn" href="{{ link.url | relative_url }}">{{ link.label }}</a>{% endfor %}
+    {% if pub.bib %}<a class="btn" href="{{ '/files/' | append: pub.bib | relative_url }}">BibTeX</a>{% endif %}
+  </div>
+  {% endif %}
+</article>

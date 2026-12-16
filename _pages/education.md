@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: site-page
 title: "Education"
 permalink: /education/
 author_profile: true

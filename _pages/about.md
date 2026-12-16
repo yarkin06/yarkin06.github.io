@@ -1,6 +1,10 @@
 ---
 permalink: /
+layout: site-home
 title: "Welcome"
+role: "Ph.D. Candidate in Computer Engineering · Northeastern University · Boston, MA"
+portrait: "portrait.jpg"
+cv: "/files/CV_AYBERK_YARKIN_YILDIZ.pdf"
 author_profile: true
 redirect_from: 
   - /about/

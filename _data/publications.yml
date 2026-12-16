@@ -1,0 +1,105 @@
+# Publications, newest first. Used by the Publications page and the home page.
+#
+#   type:     "conference" (Conferences & Journals) or "preprint" (Preprints)
+#   badge:    short venue label shown above the title
+#   authors:  Markdown, so **A. Y. Yıldız** shows in bold
+#   links:    buttons under the entry; local files start with /files/
+#   bib:      optional BibTeX file name in /files/
+#   recent:   true to also list it under "Recent papers" on the home page
+
+- title: "Markovian Experimental Design under Concept Drift"
+  type: conference
+  badge: "NeurIPS 2026"
+  authors: "**A. Y. Yıldız**, L. Su, C. Joe-Wong, E. Yeh, and S. Ioannidis"
+  venue: "Advances in Neural Information Processing Systems 39 (2026)"
+  recent: true
+  links:
+    - label: "Paper"
+      url: "/files/C_MarkovianExperimental_NeurIPS_2026.pdf"
+    - label: "OpenReview"
+      url: "https://openreview.net/forum?id=4acu0z3RVl#discussion"
+    - label: "Poster"
+      url: "/files/P_MarkovianExperimental_NeurIPS_2026.pdf"
+    - label: "Code"
+      url: "https://github.com/neu-spiral/MarkovExp"
+
+- title: "Communication-Aware Model Distributed Inference via Latent Representation Compression"
+  type: conference
+  badge: "ACM MobiHoc 2026"
+  authors: "P. Gholami, T. T. Davarakis, T. Li, M. Sirera Perelló, S. Reddy, **A. Y. Yıldız**, A. Arora, A. Eryilmaz, S. Ioannidis, C. Li, H. Seferoglu, and N. Shroff"
+  venue: "Proceedings of the Twenty-seventh International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (2026)"
+  recent: true
+  links:
+    - label: "Paper"
+      url: "https://arxiv.org/abs/2609.30413"
+    - label: "Code"
+      url: "https://github.com/neu-spiral/communication-aware-inference"
+
+- title: "T-PRIME: Real-Time Deployment of a Transformer-Based Protocol Identification for Machine-Learning at the Edge"
+  type: conference
+  badge: "IEEE Transactions on Networking 2026"
+  authors: "M. Belgiovine, J. Groen, M. Sirera, C. Tassie, **A. Y. Yıldız**, S. Ioannidis, and K. Chowdhury"
+  venue: "IEEE Transactions on Networking (2026)"
+  recent: true
+  bib: "tprime-tnet.bib"
+  links:
+    - label: "Paper"
+      url: "https://ieeexplore.ieee.org/abstract/document/11614897"
+    - label: "Code"
+      url: "https://github.com/genesys-neu/t-prime"
+
+- title: "Gradient Boosting Decision Trees on Medical Diagnosis over Tabular Data"
+  type: conference
+  badge: "IEEE ICAD 2025"
+  authors: "**A. Y. Yıldız** and A. Kalayci"
+  venue: "2025 IEEE International Conference on AI and Data Analytics (ICAD). IEEE, 2025"
+  bib: "gbdt.bib"
+  links:
+    - label: "Paper"
+      url: "https://ieeexplore.ieee.org/abstract/document/11114069"
+    - label: "Code"
+      url: "https://github.com/yarkin06/TabularGBDT"
+
+- title: "Detection and Classification Architecture for SDR Based Radar Electronic Support Measure Systems"
+  type: conference
+  badge: "IEEE SIU 2024"
+  authors: "G. S. Yavuz, B. Sayğılı, Y Aydınlı, R. Dalkıran, İ. Eşin, M. Uluçay, B. Uykulu, S. S. Kıyma, O. Arikan, and **A. Y. Yıldız**"
+  venue: "2024 32nd Signal Processing and Communications Applications Conference (SIU). IEEE, 2024"
+  bib: "siu.bib"
+  links:
+    - label: "Paper"
+      url: "https://ieeexplore.ieee.org/abstract/document/10600750"
+
+- title: "Multivariate Time Series Imputation with Transformers"
+  type: conference
+  badge: "IEEE SPL 2022"
+  authors: "**A. Y. Yıldız**, E. Koç, and A. Koç"
+  venue: "IEEE Signal Processing Letters 29 (2022): 2517-2521"
+  bib: "mtsit.bib"
+  links:
+    - label: "Paper"
+      url: "https://ieeexplore.ieee.org/abstract/document/9964035"
+    - label: "Code"
+      url: "https://github.com/koc-lab/MTSIT"
+
+- title: "T-PRIME: Transformer-Based Protocol Identification for Machine-Learning at the Edge"
+  type: preprint
+  badge: "arXiv 2024"
+  authors: "M. Belgiovine, J. Groen, M. Sirera, C. Tassie, **A. Y. Yıldız**, S. Trudeau, S. Ioannidis, and K. Chowdhury"
+  venue: "arXiv preprint arXiv:2401.04837 (2024)"
+  bib: "tprime.bib"
+  links:
+    - label: "Paper"
+      url: "https://arxiv.org/abs/2401.04837"
+    - label: "Code"
+      url: "https://github.com/genesys-neu/t-prime"
+
+- title: "sEMG Motion Classification via Few-Shot Learning with Applications to Sports Science"
+  type: preprint
+  badge: "TechRxiv 2023"
+  authors: "M. Ergeneci, E. Bayram, **A. Y. Yıldız**, D. Carter, and P. Kosmas"
+  venue: "TechRxiv (2023)"
+  bib: "semg.bib"
+  links:
+    - label: "Paper"
+      url: "https://www.techrxiv.org/doi/full/10.36227/techrxiv.22577374.v1"

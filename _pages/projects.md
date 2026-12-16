@@ -1,13 +1,13 @@
 ---
-layout: archive
-title: ""
+layout: site-page
+title: "Projects"
 permalink: /projects/
 author_profile: true
 ---
 
 
 Research Projects
-======
+------
 * **Per-PRB Radar Detection and Localization in 5G NR Spectrograms**, *Present*
     * Developed deep-learning-based spectrum-sensing models to localize radar emissions at per-resource-block resolution in 5G NR recordings, demonstrating reliable fine-grained detection under severe class imbalance and low-SNR conditions.
 * **Markovian Experimental Design under Concept Drift**, *Present*, [View Publication](/files/C_MarkovianExperimental_NeurIPS_2026.pdf)
@@ -23,18 +23,17 @@ Research Projects
 * **sEMG Motion Classification and Anomaly Detection**, *2023*, [View Preprint](https://www.techrxiv.org/doi/full/10.36227/techrxiv.22577374.v1)
     * Developed few-shot Siamese learning models to address limited-label sEMG motion classification, achieving robust generalization across unseen motion patterns.
 * **Multivariate Time Series Imputation With Transformers**, *2022*, [View Publication](https://ieeexplore.ieee.org/abstract/document/9964035)
-    * Designed a Transformer-based autoencoder to solve missing-value imputation in multivariate time series, outperforming seven state-of-the-art methods by 13.5–50.5\% over benchmark datasets.
+    * Designed a Transformer-based autoencoder to solve missing-value imputation in multivariate time series, outperforming seven state-of-the-art methods by 13.5–50.5% over benchmark datasets.
 * **Nano-drone Project**, *2021*
     * Designed and integrated nano-drone hardware and software using Altium Designer to address agility and visibility constraints in aerial platforms, resulting in a nano-scale PCB that improved maneuverability and reduced visual detectability.
 * **Drive Coil Project**, *2020*
     * Designed a drive coil in MATLAB to enable magnetic-field–based particle analysis when paired with a receive coil, supporting accurate characterization via controlled electromagnetic excitation.
 
 
-<br>
 
 
 Course Projects
-======
+------
 * **Genetic Algorithms for Feature Selection**, *2023*, [View Preprint](https://arxiv.org/abs/2401.10846)
     * Parallelized distributed genetic algorithms in PySpark and JobLib to accelerate feature subset exploration, enabling concurrent training of large-scale machine learning models.
 * **Deep Learning Course Project**, *2022*
