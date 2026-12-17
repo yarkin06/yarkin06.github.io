@@ -13,6 +13,7 @@
   authors: "**A. Y. Yıldız**, L. Su, C. Joe-Wong, E. Yeh, and S. Ioannidis"
   venue: "Advances in Neural Information Processing Systems 39 (2026)"
   recent: true
+  bib: "markovian.bib"
   links:
     - label: "Paper"
       url: "https://openreview.net/forum?id=4acu0z3RVl#discussion"
